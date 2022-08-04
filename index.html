@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busy Mom Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Busy Mom Planner</h1>
+  </header>
+
+  <main>
+    <!-- Month Navigation -->
+    <section class="calendar-header">
+      <button id="prevMonth">&lt;</button>
+      <h2 id="monthYear"></h2>
+      <button id="nextMonth">&gt;</button>
+    </section>
+
+    <!-- Calendar Grid -->
+    <section class="calendar-grid" id="calendar"></section>
+
+    <!-- Day Modal for adding activities -->
+    <div class="modal" id="dayModal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3 id="modalDate"></h3>
+        <ul id="activityList"></ul>
+        <input type="text" id="activityInput" placeholder="Add new activity" />
+        <button id="addActivityBtn">Add Activity</button>
+        <p id="suggestionBox"></p>
+      </div>
+    </div>
+
+    <!-- Motivation Tags -->
+    <section class="motivation-tags">
+      <h2>Motivation Tags</h2>
+      <div class="tags">
+        <span class="tag">💪 Stay Strong</span>
+        <span class="tag">🌸 Self-Care</span>
+        <span class="tag">🧘 Mindful</span>
+        <span class="tag">📚 Learning</span>
+      </div>
+    </section>
+
+    <!-- Weekly Advice -->
+    <section class="weekly-advice">
+      <h2>This Week's Advice</h2>
+      <p id="advice">Remember to plan small wins every day!</p>
+    </section>
+  </main>
+
+  <script src="js/calendar.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
